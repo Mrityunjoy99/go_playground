@@ -1,0 +1,42 @@
+goos: darwin
+goarch: arm64
+pkg: stringconcat
+cpu: Apple M4 Pro
+BenchmarkStringConcatenation/BytesBuffer_2Strings-14         	51723466	        22.94 ns/op	      80 B/op	       2 allocs/op
+BenchmarkStringConcatenation/Plus_2Strings-14                	72307851	        16.53 ns/op	      16 B/op	       1 allocs/op
+BenchmarkStringConcatenation/Sprintf_2Strings-14             	16594698	        73.33 ns/op	      80 B/op	       5 allocs/op
+BenchmarkStringConcatenation/Join_2Strings-14                	71432643	        16.71 ns/op	      16 B/op	       1 allocs/op
+BenchmarkStringConcatenation/Builder_2Strings-14             	58177939	        21.33 ns/op	      24 B/op	       2 allocs/op
+BenchmarkStringConcatenation/BuilderPrealloc_2Strings-14     	82723676	        14.25 ns/op	      16 B/op	       1 allocs/op
+BenchmarkStringConcatenation/Plus_5Strings-14                	19998444	        58.99 ns/op	      88 B/op	       4 allocs/op
+BenchmarkStringConcatenation/Sprintf_5Strings-14             	 7441142	       165.2 ns/op	     224 B/op	      11 allocs/op
+BenchmarkStringConcatenation/Join_5Strings-14                	42510856	        27.85 ns/op	      32 B/op	       1 allocs/op
+BenchmarkStringConcatenation/Builder_5Strings-14             	31618956	        39.81 ns/op	      56 B/op	       3 allocs/op
+BenchmarkStringConcatenation/BuilderPrealloc_5Strings-14     	54125469	        21.53 ns/op	      32 B/op	       1 allocs/op
+BenchmarkStringConcatenation/BytesBuffer_5Strings-14         	38601344	        29.98 ns/op	      96 B/op	       2 allocs/op
+BenchmarkStringConcatenation/Plus_10Strings-14               	 9307860	       135.3 ns/op	     328 B/op	       9 allocs/op
+BenchmarkStringConcatenation/Sprintf_10Strings-14            	 3514581	       341.0 ns/op	     512 B/op	      21 allocs/op
+BenchmarkStringConcatenation/Join_10Strings-14               	25788195	        45.82 ns/op	      64 B/op	       1 allocs/op
+BenchmarkStringConcatenation/Builder_10Strings-14            	19240378	        62.89 ns/op	     120 B/op	       4 allocs/op
+BenchmarkStringConcatenation/BuilderPrealloc_10Strings-14    	35139091	        32.97 ns/op	      64 B/op	       1 allocs/op
+BenchmarkStringConcatenation/BytesBuffer_10Strings-14        	27745530	        43.96 ns/op	     128 B/op	       2 allocs/op
+BenchmarkStringConcatenation/Builder_50Strings-14            	 4647619	       238.3 ns/op	    1016 B/op	       7 allocs/op
+BenchmarkStringConcatenation/BuilderPrealloc_50Strings-14    	 9535646	       124.9 ns/op	     320 B/op	       1 allocs/op
+BenchmarkStringConcatenation/BytesBuffer_50Strings-14        	 4563098	       267.0 ns/op	    1280 B/op	       5 allocs/op
+BenchmarkStringConcatenation/Plus_50Strings-14               	 1000000	      1174 ns/op	    7592 B/op	      49 allocs/op
+BenchmarkStringConcatenation/Sprintf_50Strings-14            	  680290	      1753 ns/op	    4852 B/op	     101 allocs/op
+BenchmarkStringConcatenation/Join_50Strings-14               	 5362281	       228.6 ns/op	     320 B/op	       1 allocs/op
+BenchmarkStringConcatenation/Sprintf_100Strings-14           	  309692	      3987 ns/op	   14785 B/op	     201 allocs/op
+BenchmarkStringConcatenation/Join_100Strings-14              	 2648041	       445.2 ns/op	     640 B/op	       1 allocs/op
+BenchmarkStringConcatenation/Builder_100Strings-14           	 2809195	       420.2 ns/op	    1912 B/op	       8 allocs/op
+BenchmarkStringConcatenation/BuilderPrealloc_100Strings-14   	 4964576	       241.1 ns/op	     640 B/op	       1 allocs/op
+BenchmarkStringConcatenation/BytesBuffer_100Strings-14       	 2281610	       512.7 ns/op	    2624 B/op	       6 allocs/op
+BenchmarkStringConcatenation/Plus_100Strings-14              	  321007	      3619 ns/op	   30760 B/op	      99 allocs/op
+BenchmarkStringConcatenation/Plus_500Strings-14              	   15526	     78041 ns/op	  876780 B/op	     499 allocs/op
+BenchmarkStringConcatenation/Sprintf_500Strings-14           	   31101	     38895 ns/op	  286141 B/op	    1002 allocs/op
+BenchmarkStringConcatenation/Join_500Strings-14              	  551126	      2201 ns/op	    3456 B/op	       1 allocs/op
+BenchmarkStringConcatenation/Builder_500Strings-14           	  614895	      2013 ns/op	   12536 B/op	      12 allocs/op
+BenchmarkStringConcatenation/BuilderPrealloc_500Strings-14   	  964090	      1258 ns/op	    3456 B/op	       1 allocs/op
+BenchmarkStringConcatenation/BytesBuffer_500Strings-14       	  577087	      2050 ns/op	   11584 B/op	       8 allocs/op
+PASS
+ok  	stringconcat	49.213s
